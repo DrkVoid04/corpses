@@ -1,0 +1,7 @@
+main: dev.sergiferry.corpses.Corpses
+name: Corpses
+description: Corpses
+author: SergiFerry
+version: '2023.5'
+softdepend: [PlayerNPC]
+api-version: 1.17
